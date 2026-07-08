@@ -1,0 +1,6 @@
+Stock Portfolio Report
+
+AAPL : 900
+TSLA : 1500
+
+Total Value: 2400
